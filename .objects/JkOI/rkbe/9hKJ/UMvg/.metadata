@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Sales Report",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "UMvg618v20GYdzDtuWxtTQ",
+  "Reference": "NJ0D4oQQL0amDGvgN5RlZg/UMvg618v20GYdzDtuWxtTQ",
+  "ParentRef": "NJ0D4oQQL0amDGvgN5RlZg/9hKJtZybXUOrUgO1uczBSg",
+  "Created": "2026-02-19T03:15:34.1589448Z",
+  "Updated": "2026-02-19T03:15:34.1589448Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.1.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

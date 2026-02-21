@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Add New",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "ZG9ZJBFkB0WJOznlq3svOg",
+  "Reference": "NJ0D4oQQL0amDGvgN5RlZg/ZG9ZJBFkB0WJOznlq3svOg",
+  "ParentRef": "NJ0D4oQQL0amDGvgN5RlZg/9hKJtZybXUOrUgO1uczBSg",
+  "Created": "2026-02-19T03:03:35.2636606Z",
+  "Updated": "2026-02-19T03:03:35.2636606Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.1.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="isBsg5fjmkWemZF2bQlmvQ" Reference="NJ0D4oQQL0amDGvgN5RlZg/QtZALrYK10i4n__Vbp2S1Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="ubest.ubest.ph" CVScreenId="c9c0fba0-2ead-4776-8285-a43dd5eb9a98" CvType="AnyWordGroup" DesignTimeRectangle="380, 981, 100, 50" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='MainFrame' tag='IFRAME' /&gt;&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableCol='2' tableRow='64' tag='TD' /&gt;" Guid="36ffebf5-9b87-40dd-b67f-069f656586c5" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ubest' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="babcc3bf8380a6a53745a4f2f4a6bcb0.jpg" xmlns="">0wk9bu0Q-3UGjipBAV9YTJg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

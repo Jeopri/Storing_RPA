@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6-zGwlFETUmyxerlN02ibg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="ubest.ubest.ph" CVScreenId="f23ed963-0add-4811-acda-9891e3188b2e" CvTextArea="60, 306, 100, 12" CvTextArgument="DATA OPERATION" CvType="Text" DesignTimeRectangle="13, 300, 191, 23" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='                                                                                                                    ' tag='SPAN' /&gt;" Guid="26d22b50-93d0-4b7e-baf7-d8b3fd1fb810" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ubest' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="f23ed963-0add-4811-acda-9891e3188b2e" CvElementArea="177, 301, 19, 18" CvType="ArrowButton" DesignTimeRectangle="183, 302, 8, 18" FullSelectorArgument="&lt;webctrl class='submenu-icon' tag='SPAN' /&gt;" Guid="6a4b0aeb-7b18-4d74-8d7a-64257195a470" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d77565ecca1356186fdff165841d1fa0.jpg" xmlns="">0IGwgaX8IoECHejy6d6CzPA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

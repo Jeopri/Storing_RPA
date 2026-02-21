@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="vtKHv4IEckuq5u5xA2QQSQ" Reference="NJ0D4oQQL0amDGvgN5RlZg/9O-hQfyuikyhX8xR-Djg4A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="ubest.ubest.ph" CVScreenId="7d0fef4c-c1db-4a66-97a8-4ddc5fa4f0be" CvTextArea="562, 471, 173, 14" CvTextArgument="&quot;&quot;" CvType="Text" DesignTimeRectangle="543, 462, 297, 34" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='MainFrame' tag='IFRAME' /&gt;&lt;webctrl aaname='PS-0063 kids shoes 26-30' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' parentid='export_form' tag='A' idx='2' /&gt;" FuzzyMatches="10000" Guid="5c9ef2cc-70b7-47e0-97c8-bc92bfb93602" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ubest' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="9beff05f6f6cc347059318157e51e3ee.jpg" xmlns="">0cN_6BRMvx0uGN0adTsXMOA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

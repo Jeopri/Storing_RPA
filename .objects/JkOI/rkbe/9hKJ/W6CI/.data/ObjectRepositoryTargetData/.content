@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="W7wfUwVkFk6KX9oGZnniiQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="ubest.ubest.ph/user/login" CVScreenId="f0999a1b-cef8-45eb-a17a-abbff8669843" CvElementArea="817, 496, 303, 51" CvType="InputBox" DesignTimeRectangle="819, 498, 300, 48" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='login_username' tag='INPUT' /&gt;" Guid="108706d4-4653-4630-ba45-033fc6c6e95b" ScopeSelectorArgument="&lt;html app='chrome.exe' title='UBEST' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="02fea0ab7fd730900e9f21f79420712e.jpg" xmlns="">0qVh-PPJS_U6vgUbEmEjiTA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="p5ucKUI0XkK5S7ZS3pQvHA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="ubest.ubest.ph" CVScreenId="f78e1bd0-b2a4-43e0-9449-b0ae7c7771da" CvElementArea="541, 384, 301, 36" CvType="InputBox" DesignTimeRectangle="542, 386, 299, 34" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='MainFrame' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl tag='BUTTON' type='button' class='btn dropdown-toggle selectpicker btn-default' aaname='Please Select' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Please Select' /&gt;" Guid="309092dc-98e6-4ca3-a25f-62f271aeec71" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ubest' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="f78e1bd0-b2a4-43e0-9449-b0ae7c7771da" CvTextArea="541, 363, 98, 14" CvTextArgument="Select Product" CvType="Text" DesignTimeRectangle="542, 361, 97, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='MainFrame' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl aaname='Select Product' parentid='export_form' tag='SPAN' type='' class='m-right-10' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Select Product' /&gt;" Guid="01408236-587c-40e7-90cf-96a1c80c4a9c" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="619d82455c9090bb37ebffb404ebcd9a.jpg" xmlns="">0BQkzMcF2ck2_9jMbBGpfNw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

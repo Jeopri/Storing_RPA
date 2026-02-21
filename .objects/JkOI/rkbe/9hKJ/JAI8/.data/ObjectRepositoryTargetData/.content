@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ycMdOT-uqEyK072e5Ae5jQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="ubest.ubest.ph/user/login" CVScreenId="2a881bcb-00ea-4381-87e5-64db19fd1120" CvElementArea="816, 652, 304, 52" CvTextArea="948, 670, 39, 17" CvTextArgument="Login" CvType="Button" DesignTimeRectangle="818, 654, 300, 48" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='INPUT' type='submit' /&gt;" Guid="80868259-be46-457f-bf95-726f115a69b3" ScopeSelectorArgument="&lt;html app='chrome.exe' title='UBEST' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="03a82b9f28b4327ff91bed16417209f8.jpg" xmlns="">0TyjvNLBhy0mkGWFlIFkXzA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

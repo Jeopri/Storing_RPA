@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome UBEST",
+  "Type": "Screen",
+  "Id": "9hKJtZybXUOrUgO1uczBSg",
+  "Reference": "NJ0D4oQQL0amDGvgN5RlZg/9hKJtZybXUOrUgO1uczBSg",
+  "ParentRef": "NJ0D4oQQL0amDGvgN5RlZg/rkbe-mwONEiaFD8PgNIOWg",
+  "Created": "2026-02-19T02:51:15.4506414Z",
+  "Updated": "2026-02-19T02:51:15.4506414Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

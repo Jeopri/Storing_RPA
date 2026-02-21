@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Time",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "jrIlm0V-wUScHJz4hbC71A",
+  "Reference": "NJ0D4oQQL0amDGvgN5RlZg/jrIlm0V-wUScHJz4hbC71A",
+  "ParentRef": "NJ0D4oQQL0amDGvgN5RlZg/9hKJtZybXUOrUgO1uczBSg",
+  "Created": "2026-02-19T03:58:00.5219463Z",
+  "Updated": "2026-02-19T03:58:00.5219463Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.1.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

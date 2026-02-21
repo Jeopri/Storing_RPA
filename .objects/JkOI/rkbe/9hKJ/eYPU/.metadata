@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Search",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "eYPU64f6dUS8xNR2pP3AWQ",
+  "Reference": "NJ0D4oQQL0amDGvgN5RlZg/eYPU64f6dUS8xNR2pP3AWQ",
+  "ParentRef": "NJ0D4oQQL0amDGvgN5RlZg/9hKJtZybXUOrUgO1uczBSg",
+  "Created": "2026-02-19T03:16:23.9318196Z",
+  "Updated": "2026-02-19T03:16:23.9318196Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.1.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

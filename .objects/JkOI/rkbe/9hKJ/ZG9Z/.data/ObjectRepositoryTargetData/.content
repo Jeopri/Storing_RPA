@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_hfLzbBzSUS4TGMoo1Tm9g" Reference="NJ0D4oQQL0amDGvgN5RlZg/ZG9ZJBFkB0WJOznlq3svOg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="ubest.ubest.ph" CVScreenId="93d0f465-000d-48fc-8a81-6e62b1cb1c37" CvElementArea="1598, 245, 139, 38" CvTextArea="1645, 256, 65, 14" CvTextArgument="Add New" CvType="Button" DesignTimeRectangle="1600, 195, 135, 34" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='MainFrame' tag='IFRAME' /&gt;&lt;webctrl aaname='Add New' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' tag='A' idx='4' /&gt;" Guid="91fa5efe-85e0-401a-bd4f-5ee2ab1cb383" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ubest' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="17ea2377cea785be11cd61bbb2a24e04.jpg" xmlns="">0mdBnIE99vkq4HtNll1lLMA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
